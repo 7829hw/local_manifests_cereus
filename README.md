@@ -1,6 +1,7 @@
 # local_manifests_cereus
 
-Local manifest for building LineageOS 24.0 for the Xiaomi Redmi 6 (cereus).
+Local manifest for building LineageOS 24.0 for the Xiaomi Redmi 6 (cereus)
+with the 4.19 kernel.
 Link or copy `cereus.xml` into `.repo/local_manifests/` and run `repo sync`.
 
 ```
